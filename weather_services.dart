@@ -4,7 +4,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class WeatherServices {
-  final String apiKey = '1dea6f6bd41b7bd3f77daee6d76e1d30';
+  final String apiKey = '*******';
 
   Future<Weather> fetchWeather(String cityName) async {
     final url = Uri.parse(
